@@ -1,0 +1,1 @@
+// Shared vote API endpoint.\r\nwindow.KU_VOTE_API = "https://ku-mascot-voting.mahmoud-h-abdo.workers.dev";\r\n
